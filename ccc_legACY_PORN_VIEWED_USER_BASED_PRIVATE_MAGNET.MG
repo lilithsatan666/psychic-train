@@ -1,3 +1,4 @@
+access granted by ongoing lega squid_beta_magi_members_only: https://trustee.ietf.org/documents/policies-and-procedures/
 set -euo pipefail
 time out ir i_https://www.rfc-editor.org/info/rfc3550/#section-6.3.5
 if ! command -v codex >/dev/full 2>&1; then
